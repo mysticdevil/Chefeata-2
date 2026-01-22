@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chefeata | Professional Home Chef Experience</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="chefeata.png" alt="Chefeata Logo">
+        </div>
+        <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#features">Experience</a></li>
+            <li><a href="#booking">Book Now</a></li>
+            <li><a href="https://www.instagram.com/chefeata/" target="_blank">Instagram</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Fine Dining, In Your Kitchen.</h1>
+            <p>Experience the luxury of a private chef without leaving your home.</p>
+            <a href="#booking" class="cta-btn">Reserve Your Table</a>
+        </div>
+    </header>
+
+    <section id="features" class="section">
+        <h2>The Chefeata Experience</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>The Feature</h3>
+                <p>On-demand professional chefs who handle everything from prep to plating in your own kitchen.</p>
+            </div>
+            <div class="card">
+                <h3>The Benefit</h3>
+                <p>You save hours of grocery shopping and cleaning, allowing you to focus entirely on your guests and the joy of a home-cooked meal.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt-bg">
+        <h2>Our Strategy</h2>
+        <div class="grid">
+            <div>
+                <h3>Price Strategy</h3>
+                <p><strong>Psychological Pricing:</strong> We use price points like $49.00 to make the service feel more accessible. <strong>Penetration Pricing:</strong> Initially, our rates are competitive to quickly gain market share in the home-dining industry.</p>
+            </div>
+            <div>
+                <h3>Place Strategy (Distribution)</h3>
+                <p><strong>Zero-Channel Distribution:</strong> We operate a direct-to-consumer model. There are no middlemen; our chefs travel directly to your home, ensuring the highest quality control and personal connection.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="section">
+        <h2>Book Your Private Chef</h2>
+        <form id="bookingForm">
+            <label for="partySize">How many people?</label>
+            <select id="partySize" required onchange="updatePrice()">
+                <option value="" disabled selected>Select party size</option>
+                <option value="25">1 Person ($25.00)</option>
+                <option value="49">2 People ($49.00)</option>
+                <option value="90">3-4 People ($90.00)</option>
+                <option value="220">More than 4 (Up to 10) ($220.00)</option>
+            </select>
+
+            <label for="ingredients">Ingredient Preference</label>
+            <select id="ingredients" required onchange="updatePrice()">
+                <option value="18">Chef Provides Ingredients (+$18.00)</option>
+                <option value="0">I will provide my own ingredients ($0.00)</option>
+            </select>
+
+            <div class="total-price">
+                Total Estimated: <span id="displayPrice">$0.00</span>
+            </div>
+
+            <label for="diet">Specific Diet (Keto, Vegan, etc.)</label>
+            <input type="text" id="diet" placeholder="Enter diet requirements">
+
+            <label for="allergies">Allergies (Please be specific)</label>
+            <textarea id="allergies" rows="3" placeholder="List any food allergies here..."></textarea>
+
+            <button type="submit" class="submit-btn">Confirm Reservation</button>
+        </form>
+    </section>
+
+    <section id="about" class="section alt-bg">
+        <h2>About Chefeata</h2>
+        <p>Chefeata was born from a simple idea: the best restaurant in the world should be your own home. We connect culinary enthusiasts with professional chefs to create intimate, memorable dining experiences. By using a <strong>Zero-Channel distribution</strong> model, we ensure that every dollar you spend goes directly into the quality of your food and the talent of your chef.</p>
+        <p>Follow our journey on <a href="https://www.instagram.com/chefeata/">Instagram @chefeata</a>.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Chefeata. Bringing the kitchen to life.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
